@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Referencia de la hoja de estilo de Css -->
+    <link rel="stylesheet" href="assets/styles/reset.css">
+    <link rel="stylesheet" href="assets/styles/normalize.css">
+    <link rel="stylesheet" href="assets/styles/body.css">
+    <!-- Hojas de estilo para el menú -->
+    <link rel="stylesheet" href="assets/styles/menu/menu-header.css">
+    <link rel="stylesheet" href="assets/styles/menu/menu-name.css">
+    <link rel="stylesheet" href="assets/styles/menu/menu-title.css">
+    <link rel="stylesheet" href="assets/styles/menu/menu-list.css">
+    <link rel="stylesheet" href="assets/styles/menu/menu-item.css">
+    <link rel="stylesheet" href="assets/styles/menu/menu-link.css">
+    <!-- Hojas de estilo para el título -->
+    <link rel="stylesheet" href="assets/styles/title/title.css">
+    <link rel="stylesheet" href="assets/styles/title/title-profile.css">
+    <link rel="stylesheet" href="assets/styles/title/title-container.css">
+    <link rel="stylesheet" href="assets/styles/title/title-bio.css">
+    <link rel="stylesheet" href="assets/styles/title/title-subsection.css">
+    <link rel="stylesheet" href="assets/styles/title/title-network.css">
+    <link rel="stylesheet" href="assets/styles/title/title-network-item.css">
+    <link rel="stylesheet" href="assets/styles/title/title-network-link.css">
+    <!-- Hojas de estilo para acerca de mi -->
+    <link rel="stylesheet" href="assets/styles/aboutMe/about.css">
+    <link rel="stylesheet" href="assets/styles/aboutMe/about-title.css">
+    <link rel="stylesheet" href="assets/styles/aboutMe/about-container.css">
+    <link rel="stylesheet" href="assets/styles/aboutMe/about-paragraph.css">
+    <!-- Hojas de estilo para skills -->
+    <link rel="stylesheet" href="assets/styles/skills/skills.css">
+    <link rel="stylesheet" href="assets/styles/skills/skills-title.css">
+    <link rel="stylesheet" href="assets/styles/skills/skills-line.css">
+    <link rel="stylesheet" href="assets/styles/skills/skills-box.css">
+    <link rel="stylesheet" href="assets/styles/skills/skills-list.css">
+    <link rel="stylesheet" href="assets/styles/skills/skills-img.css">
+    <link rel="stylesheet" href="assets/styles/skills/skills-name.css">
+    <!-- Hojas de estilo para hobbies -->
+    <link rel="stylesheet" href="assets/styles/hobbies/hobbies.css">
+    <link rel="stylesheet" href="assets/styles/hobbies/hobbies-title.css">
+    <link rel="stylesheet" href="assets/styles/hobbies/hobbies-line.css">
+    <link rel="stylesheet" href="assets/styles/hobbies/hobbies-box.css">
+    <link rel="stylesheet" href="assets/styles/hobbies/hobbies-list.css">
+    <link rel="stylesheet" href="assets/styles/hobbies/hobbies-name.css">
+    <!-- Hojas de estilo para formación académica -->
+    <link rel="stylesheet" href="assets/styles/academic/academic.css">
+    <link rel="stylesheet" href="assets/styles/academic/academic-courses.css">
+    <link rel="stylesheet" href="assets/styles/academic/academic-title.css">
+    <link rel="stylesheet" href="assets/styles/academic/academic-box.css">
+    <link rel="stylesheet" href="assets/styles/academic/academic-list.css">
+    <link rel="stylesheet" href="assets/styles/academic/academic-item-img.css">
+    <link rel="stylesheet" href="assets/styles/academic/academic-item-title.css">
+    <link rel="stylesheet" href="assets/styles/academic/academic-item-subtitle.css">
+    <!-- Hojas de estilo para proyectos -->
+    <link rel="stylesheet" href="assets/styles/experience/experience.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-title.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-text.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-section-title.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-repo.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-info.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-img.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-description.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-demo.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-box.css">
+    <link rel="stylesheet" href="assets/styles/experience/experience-container.css">
+    <!-- Hojas de estilo para contacto -->
+    <link rel="stylesheet" href="assets/styles/contact/contact.css">
+    <link rel="stylesheet" href="assets/styles/contact/contact-title.css">
+    <link rel="stylesheet" href="assets/styles/contact/contact-textarea.css">
+    <link rel="stylesheet" href="assets/styles/contact/contact-subtext.css">
+    <link rel="stylesheet" href="assets/styles/contact/contact-input.css">
+    <link rel="stylesheet" href="assets/styles/contact/contact-form.css">
+    <link rel="stylesheet" href="assets/styles/contact/contact-button.css">
+    <link rel="stylesheet" href="assets/styles/contact/contact-label.css">
+    <!-- Hojas de estilo para el footer -->
+    <link rel="stylesheet" href="assets/styles/footer/footer.css">
+    <link rel="stylesheet" href="assets/styles/footer/footer__rodape.css">
+    <!-- Referencias externas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Fonte del Proyecto Raleway -->
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <title>Mi Portafolio</title>
+</head>
+<body class="tudo">
+    <!-- Sección del Menú  -->
+    <header class="menu">
+        <nav class="menu__header">
+            <div class="menu__name">
+                <img class="header__img" src="assets/img/vector.png" alt="Brillo">
+                <h3 class="menu__title">Nahuel Ledesma</h3>
+            </div>
+            <ul class="menu__list">
+                <li class="menu__list__item"><a class="menu__list_link" href="#sobre-mi">Sobre mi</a></li>
+                <li class="menu__list__item"><a class="menu__list_link" href="#skills">Skills</a></li>
+                <li class="menu__list__item"><a class="menu__list_link" href="#hobbies">Hobbies</a></li>
+                <li class="menu__list__item"><a class="menu__list_link" href="#formacion">Formación</a></li>
+                <li class="menu__list__item"><a class="menu__list_link" href="#xp">Proyectos</a></li>
+            </ul>
+            <li class="menu__list__item"><a class="menu__list_link" href="#contacto">nahuledes17@gmail.com</a></li>
+        </nav>
+    </header>
+
+    <!-- Sección del Header/Title/Hero -->
+    <section class="title">
+        <div class="title__div">
+            <div class="profile">
+                <img class="title__profile" src="assets/img/perfil.jpg">
+            </div>
+            <div class="title__container">
+                <h2 class="title__bio">Soy Nahuel Ledesma, desarrollador en C# a través de proyectos universitarios</h2>
+                <h2 class="title__bio">Actualmente estoy enfocando mi formación en backend con .NET.</h2>
+                <h3 class="title__subsection">Actualmente formándome en la Universidad de Luján</h3>
+                <ul class="title__network">
+                     <!-- Enlaces de redes sociales -->
+                    <li class="title__network__item"><a class="title__network__link" href="https://github.com/NahuelLedesma" target="_blank">Github <img src="assets/img/arrow.png"> </a></li>
+                    <li class="title__network__item"><a class="title__network__link" href="https://www.linkedin.com/in/nahuel-ledesma-14093b180/" target="_blank">Linkedin <img src="assets/img/arrow.png"></a></li>
+                    <li class="title__network__item"><a class="title__network__link" href="https://www.instagram.com/nahuuu_ledesma/" target="_blank">Instagram <img src="assets/img/arrow.png"></a></li>
+                    <li class="title__network__item"><a class="title__network__link" href="assets/CV.docx">Currículo <img src="assets/img/arrow.png"></a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección sobre mi -->
+    <section class="about" id="sobre-mi">
+        <div class="about__container">
+            <h3 class="about__title">Sobre mi</h3>
+            <p class="about__paragraph">Llevo varios años programando con C y C# en el contexto académico.</p>
+            <p class="about__paragraph">En los últimos meses empecé a enfocarme seriamente en el ecosistema .NET para backend</p>
+            <p class="about__paragraph">Me interesa crecer como desarrollador backend, construir soluciones robustas y seguir ampliando mis conocimientos</p>
+        </div>
+    </section>
+
+    <!-- Sección de Skills -->
+    <section class="skills" id="skills">
+        <h3 class="skills__title">Skills</h3>
+            <div class="skills__line">
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/.net.png" alt=""></li>
+                        </div> 
+                        <li class="skills__name">.NET</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/aspcore.png" alt=""></li>
+                        </div> 
+                        <li class="skills__name">ASP.NET Core</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/sql.png" alt=""></li>
+                        </div> 
+                        <li class="skills__name">SQLite / SQL</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/apirest.png" alt=""></li>
+                        </div>    
+                        <li class="skills__name">APIs REST</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/git.png" alt=""></li>
+                        </div>    
+                        <li class="skills__name">Git</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/cl.png" alt=""></li>
+                        </div>    
+                        <li class="skills__name">C</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/oop.png" alt=""></li>
+                        </div> 
+                        <li class="skills__name">OOP</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/c.png" alt=""></li>
+                        </div> 
+                        <li class="skills__name">C#</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/english.jpg" alt=""></li>
+                        </div> 
+                        <li class="skills__name">Inglés (intermedio)</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/javascript.png" alt=""></li>
+                        </div> 
+                        <li class="skills__name">JavaScript</li>
+                    </ul>
+                </div>
+
+                <div class="skills__box">
+                    <ul class="skills__list">
+                        <div class="skills__img">
+                            <li><img class="img" src="assets/img/python.png" alt=""></li>
+                        </div> 
+                        <li class="skills__name">Python</li>
+                    </ul>
+                </div>
+            </div>
+    </section>
+
+    <!-- Sección de Hobbies -->
+    <section class="hobbies" id="hobbies">
+        <h3 class="hobbies__title">Hobbies</h3>
+        <div class="hobbies__line">
+            <div class="hobbies__box">
+                <ul class="hobbies__list">
+                    <li class="hobbies__name">Ajedrez</li>
+                </ul>
+            </div>
+
+            <div class="hobbies__box">
+                <ul class="hobbies__list">
+                    <li class="hobbies__name">Oír música</li>
+                </ul>
+            </div>
+
+            <div class="hobbies__box">
+                <ul class="hobbies__list">
+                    <li class="hobbies__name">Leer</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Formación académica -->
+    <section class="academic" id="formacion">
+        <h2 class="academic__title">Formación académica</h2>
+        <div class="academic__courses">
+            <div class="academic__courses__box">
+                <ul class="academic__courses__list">
+                    <!-- Pon el logotipo de la institución de formación -->
+                    <li class="academic__courses__item__img"><img class="img" src="assets/img/unlu.jpg"></li>
+                    <li class="academic__courses__item__title"><h4>Sistemas de Información</h4></li>
+                    <li class="academic__courses__item__subtitle"><p>2021 - En curso</p></li>
+                </ul>
+            </div>
+            <div class="academic__courses__box">
+                <ul class="academic__courses__list">
+                    <!--Pon el logotipo de la institución de formación -->
+                    <li class="academic__courses__item__img"><img class="img" src="assets/img/alura_logo.png"></li>
+                    <li class="academic__courses__item__title"><h4>Desarrollo web Alura</h4></li>
+                    <li class="academic__courses__item__subtitle"><p>2022 - En curso</p></li>
+                </ul>
+            </div>
+            <div class="academic__courses__box">
+                <ul class="academic__courses__list">
+                    <!-- Pon el logotipo de la institución de formación -->
+                    <li class="academic__courses__item__img"><img class="img" src="assets/img/movistar.jpg"></li>
+                    <li class="academic__courses__item__title"><h4>Front-End - Movistar fundación telefónica</h4></li>
+                    <li class="academic__courses__item__subtitle"><p>2021 - Finalizado</p></li>
+                </ul>
+            </div>
+
+            <div class="academic__courses__box">
+                <ul class="academic__courses__list">
+                    <!-- Pon el logotipo de la institución de formación -->
+                    <li class="academic__courses__item__img"><img class="img" src="assets/img/utn.jpg"></li>
+                    <li class="academic__courses__item__title"><h4>Bootstrap - UTN</h4></li>
+                    <li class="academic__courses__item__subtitle"><p>2021 - Finalizado</p></li>
+                </ul>
+            </div>
+
+            <div class="academic__courses__box">
+                <ul class="academic__courses__list">
+                    <!-- Pon el logotipo de la institución de formación -->
+                    <li class="academic__courses__item__img"><img class="img" src="assets/img/cambridge.jpg"></li>
+                    <li class="academic__courses__item__title"><h4>Inglés - Cambridge</h4></li>
+                    <li class="academic__courses__item__subtitle"><p>2015 - 2020. Finalizado</p></li>
+                </ul>
+            </div>
+
+            <div class="academic__courses__box">
+                <ul class="academic__courses__list">
+                    <!-- Pon el logotipo de la institución de formación -->
+                    <li class="academic__courses__item__img"><img class="img" src="assets/img/uade.png"></li>
+                    <li class="academic__courses__item__title"><h4>Tecnicatura en Desarrollo de videojuegos - UADE</h4></li>
+                    <li class="academic__courses__item__subtitle"><p>2017 - 2020. Finalizado</p></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Experiencia Profesional/Proyectos-->
+    <section class="experience" id="xp">
+        <h2 class="experience__section__title" >Proyectos Realizados</h2>
+        <div class="experience__container">
+            <div class="experience__box">
+                <div class="swiper mySwiper1">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/MiniApi/captura1.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/MiniApi/captura2.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/MiniApi/captura3.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/MiniApi/captura4.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/MiniApi/captura5.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/MiniApi/captura6.jpg">
+                        </div>
+                    </div>
+
+                    <!-- Puntos -->
+                    <div class="swiper-pagination"></div>
+
+                    <!-- Flechas -->
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+                <div class="experience__info-container">
+                    <h2 class="experience__title">Miniapi.NET - API REST con ASP.NET Core</h2>
+                    <h3 class="experience__text">API CRUD + SQLite + EF Core + Serilog</h3>
+                    <p>
+                        API REST completa con persistencia real, validación con DTOs, middleware de excepcionesm
+                        logging estructurado y documentación Swagger
+                    </p>
+                    <div class="experience__description">    
+                        <!-- Pon el enlace del proyecto en Github o GithubPages -->
+                        <span class="experience__repo"><a href="https://github.com/nahuelledesma/MiniApi-.NET" target="_blank"><button class="experience__button--repo">Repositório</button></a></span>
+                    </div>
+                </div>
+            </div>  
+
+            <div class="experience__box">
+                <div class="swiper mySwiper2">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/Inventory/captura1.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/Inventory/captura2.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/Inventory/captura3.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/Inventory/captura4.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/Inventory/captura5.jpg">
+                        </div>
+                    </div>
+
+                    <!-- Puntos -->
+                    <div class="swiper-pagination"></div>
+
+                    <!-- Flechas -->
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+                <div class="experience__info-container">
+                <h2 class="experience__title">Inventory Manager - C# Console App</h2>
+                    <h3 class="experience__text">CRUD de Productos</h3>
+                    <p>
+                        Aplicación de consola que implementa operaciones CRUD con enfoque en lógica, validación
+                        y buenas prácticas de programación orientada a objetos.
+                    </p>
+                    <div class="experience__description">
+                        <!-- Pon el enlace del proyecto en Github o GithubPages -->
+                        <span class="experience__repo"><a href="https://github.com/nahuelledesma/Inventory-.NET" target="_blank"><button class="experience__button--repo">Repositório</button></a></span>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience__box">
+                <div class="experience__box">
+                <div class="swiper mySwiper3">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/Structures/captura1.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/Structures/captura2.jpg">
+                        </div>
+                        <div class="swiper-slide">
+                            <img class="experience__img" src="assets/img/Structures/captura3.jpg">
+                        </div>
+                    </div>
+
+                    <!-- Puntos -->
+                    <div class="swiper-pagination"></div>
+
+                    <!-- Flechas -->
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+                <div class="experience__info-container">
+                <h2 class="experience__title">Data Structures in C#</h2>
+                    <h3 class="experience__text">Listas, Pilas, Colas, Árboles</h3>
+                    <p>Implementación desde cero de estructuras de datos clásicas con nodos, iteradores personalizados,
+                        pruebas por consola y diseño orientado a algorítmos.
+                    </p>
+                    <div class="experience__description">
+                        <!-- Pon el enlace del proyecto en Github o GithubPages -->
+                        <span class="experience__repo"><a href="https://github.com/nahuelledesma/Estructuras-de-Datos-y-Algoritmos-en-C-.NET-" target="_blank"><button class="experience__button--repo">Repositório</button></a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>  
+
+    <!-- Sección de Contacto -->
+    <section class="formcontact" id="contacto">
+        <div  class="formcontact__contacto">
+            <h2 class="formcontact__title">Contacto</h2>
+            <h3 class="formcontact__subtext">¿Quieres contactarme?</h3>
+            <h3 class="formcontact__subtext">Complete el siguiente formulario y me pondré en contacto con usted lo antes posible. </h3>
+            <form action="https://formsubmit.co/nahuledes17@gmail.com" method="POST" class="formcontact__form" name="form" id="formulario">    
+                <!-- Grupo: Nombre -->
+                <div class="formulario__grupo" id="grupo__nombre">
+                    <label for="nombre" class="formulario__label">Nombre : </label>
+                    <div class="formulario__grupo-input">
+                        <input type="text" class="formulario__input" name="nombre" id="nombre" value="">
+                        <i class="formulario__validacion-estado fas fa-times-circle"></i>
+                    </div>
+                    <p class="formulario__input-error">El nombre solo puede contener letras y hasta 40 carácteres</p>
+                </div>
+
+                <!-- Grupo: Correo Electronico -->
+                <div class="formulario__grupo" id="grupo__correo">
+                    <label for="correo" class="formulario__label">Correo Electrónico : </label>
+                    <div class="formulario__grupo-input">
+                        <input type="email" class="formulario__input" name="correo" id="correo" value="">
+                        <i class="formulario__validacion-estado fas fa-times-circle"></i>
+                    </div>
+                    <p class="formulario__input-error">El correo solo puede contener letras, numeros, puntos, guiones y guion bajo.</p>
+                </div>
+
+                <!-- Grupo: Asunto -->
+                <div class="formulario__grupo" id="grupo__asunto">
+                    <label for="asunto" class="formulario__label">Asunto : </label>
+                    <div class="formulario__grupo-input">
+                        <input type="text" class="formulario__input" name="asunto" id="asunto" value="">
+                        <i class="formulario__validacion-estado fas fa-times-circle"></i>
+                    </div>
+                    <p class="formulario__input-error">El nombre solo puede contener letras y números y hasta 50 carácteres</p>
+                </div>
+
+                <!-- Grupo: Mensaje -->
+                <div class="formulario__grupo" id="grupo__mensaje">
+                    <label for="mensaje" class="formulario__label">Mensaje :</label>
+                    <div class="formulario__grupo-input">
+                        <input class="formulario__input mensaje" name="mensaje" id="mensaje">
+                        <i class="formulario__validacion-estado fas fa-times-circle"></i>
+                    </div>
+                    <p class="formulario__input-error">El mensaje solo puede contener hasta 300 carácteres</p>
+                </div>
+    
+                <div class="formulario__mensaje" id="formulario__mensaje">
+                    <p><i class="fas fa-exclamation-triangle"></i> <b>Error:</b> Por favor rellena el formulario correctamente. </p>
+                </div>
+    
+                <div class="formulario__grupo formulario__grupo-btn-enviar">
+                    <button type="submit" class="formcontact__button">Enviar</button>
+                    <p class="formulario__mensaje-exito" id="formulario__mensaje-exito">Formulario enviado exitosamente!</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sección de Footer -->
+    <section class="footer">
+        <div class="footer__rodape">
+            <p>Desarrollado por Nahuel Joaquín Ledesma</p>
+            <p>2025</p>
+        </div>
+    </section>
+
+    <!-- Script del documento JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/javascript/validacion.js"></script>
+</body>

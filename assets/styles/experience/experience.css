@@ -1,0 +1,456 @@
+/*
+    Merged CSS for `assets/styles/experience`.
+    Source files merged on 2025-11-27. Originals are kept in `backup/`.
+*/
+/*
+    Merged CSS for `assets/styles/experience`.
+    Source files merged on 2025-11-27. Originals are kept in `backup/`.
+*/
+
+    /* ------------------ base experience (from original experience.css) ------------------ */
+    .experience{
+        margin-top: 3rem;
+        text-align: center;
+        font-weight: 700;
+        font-size: 2rem;
+        line-height: 38px;
+        padding-left: 15rem;
+        width: 75%;
+    }
+
+    @media screen and (max-width: 768px) {
+        .experience{
+            width: 100%;
+            font-size: 1rem;
+            text-align: left;
+            line-height: 19px;
+            padding-left: 2rem;
+        }
+    }
+
+    @media screen and (max-width:480px) {
+        .experience{
+            padding-left: 0;  
+            text-align: center;  
+        }
+    }
+
+    /* Lightbox / zoom button styles (from original experience.css) */
+    .zoom-btn{
+        position: absolute;
+        right: 0.6rem;
+        bottom: 0.6rem;
+        background: rgba(0,0,0,0.55);
+        border: none;
+        color: #fff;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        padding: 0;
+    }
+
+    .zoom-btn{
+        z-index: 50;
+        pointer-events: auto;
+    }
+
+    .zoom-btn svg{ color: #fff; }
+
+    .image-modal{
+        position: fixed;
+        inset: 0;
+        display: none;
+        z-index: 9999;
+    }
+
+    .image-modal.open{ display: block; }
+
+    .image-modal__backdrop{
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.8);
+    }
+
+    .image-modal__content{
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: auto; /* permitir interacción con botones y la imagen */
+    }
+
+    .image-modal__img{
+        max-width: 90%;
+        max-height: 90%;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+        pointer-events: auto;
+    }
+
+    .image-modal__close{
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        z-index: 10001;
+        background: rgba(0,0,0,0.6);
+        color: #fff;
+        border: none;
+        font-size: 28px;
+        line-height: 1;
+        width: 44px;
+        height: 44px;
+        border-radius: 6px;
+        cursor: pointer;
+        pointer-events: auto;
+    }
+
+    @media screen and (max-width: 480px){
+        .zoom-btn{ width:36px; height:36px; right:0.4rem; bottom:0.4rem }
+        .image-modal__close{ width:36px; height:36px; font-size:22px }
+    }
+
+    /* Overlay zoom button positioned on the swiper container */
+    .swiper-zoom-overlay{
+        position: absolute;
+        right: 0.6rem;
+        bottom: 0.6rem;
+        z-index: 60;
+    }
+
+    /* Modal navigation buttons */
+    .image-modal__nav{
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0,0,0,0.45);
+        color: #fff;
+        border: none;
+        width: 44px;
+        height: 44px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 22px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: auto;
+    }
+
+    .image-modal__prev{ left: 1rem }
+    .image-modal__next{ right: 1rem }
+
+    @media screen and (max-width: 480px){
+        .image-modal__nav{ width:36px; height:36px; font-size:18px }
+    }
+
+
+    /* Mejor foco para accesibilidad */
+    .zoom-btn:focus{
+        outline: 2px solid rgba(255,255,255,0.9);
+        outline-offset: 2px;
+    }
+
+    /* ------------------ layout & boxes (from experience-box.css) ------------------ */
+    .experience__box{
+        display: flex;
+        flex-direction: row;
+        padding-top: 5rem;
+        justify-content: flex-start;
+        align-content: center;
+        align-items: center;
+        text-align: left;
+    }
+
+    /* Hover profesional: sombra y elevación sin romper layout */
+    .experience__box{
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        will-change: transform, box-shadow;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        border-radius: 14px;
+    }
+
+    .experience__box:nth-child(2){
+        display: flex;
+        flex-direction: row-reverse;
+        padding-top: 5rem;
+        justify-content: flex-start;
+        align-content: center;
+        align-items: center;
+        text-align: left;
+    }
+
+    @media screen and (max-width: 768px) {
+        .experience__box{
+            flex-direction: column;
+            padding-top: 4rem;
+            align-items: flex-start;
+        }
+
+        .experience__box:nth-child(2){
+            flex-direction: column;
+            align-items: flex-start; 
+            padding-top: 4rem;
+        }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+        .experience__box:hover{
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(0,0,0,0.14);
+        }
+    }
+
+    .swiper {
+        width: 100%;
+        max-width: 900px;
+        aspect-ratio: 16 / 9;
+        border-radius: 12px;
+        overflow: hidden;
+        position: relative;
+        background: #000;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    /* Layout between media and info */
+    .experience__box > .swiper {
+        flex: 0 0 60%;
+    }
+    .experience__info-container{
+        flex: 1 1 40%;
+    }
+
+    .swiper-slide {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    /* Swiper controls visibility and style improvements */
+    .swiper-button-next, .swiper-button-prev{
+        color: #ffffff;
+        z-index: 80;
+        width: 44px;
+        height: 44px;
+        background: rgba(0,0,0,0.45);
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .swiper-button-next::after, .swiper-button-prev::after{
+        font-size: 18px;
+    }
+    .swiper-pagination-bullet{
+        background: rgba(255,255,255,0.6);
+        opacity: 1;
+    }
+    .swiper-pagination-bullet-active{
+        background: #ffffff;
+    }
+
+    @media screen and (max-width: 768px) {
+        .swiper{
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+        }
+        .experience__box{
+            padding-top: 2.5rem;
+        }
+        .experience__box > .swiper, .experience__info-container{ flex: none; width: 100%; }
+
+        /* Mobile-specific control sizing and spacing */
+        .swiper-button-next, .swiper-button-prev{
+            width: 36px;
+            height: 36px;
+            background: rgba(0,0,0,0.5);
+        }
+        .swiper-button-next::after, .swiper-button-prev::after{
+            font-size: 16px;
+        }
+        .swiper-pagination{
+            bottom: 10px;
+        }
+
+        /* Zoom button smaller on mobile and offset inside the swiper */
+        .zoom-btn{
+            width: 40px;
+            height: 40px;
+            right: 12px;
+            bottom: 12px;
+            background: rgba(0,0,0,0.5);
+        }
+
+        /* Modal should fit mobile viewports without overflowing */
+        .image-modal{
+            padding: 12px;
+        }
+        .image-modal__img{
+            max-width: 100%;
+            max-height: 85vh;
+            object-fit: contain;
+        }
+    }
+
+    @media screen and (max-width: 480px) {
+        .swiper{
+            aspect-ratio: 4 / 3;
+            border-radius: 8px;
+        }
+    }
+
+    /* ------------------ image rules (from experience-img.css) ------------------ */
+    .experience__img{
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        padding: 0;
+    }
+
+    @media screen and (max-width: 768px) {
+        .experience__img{
+            width: 100%;
+            height: 100%;
+            padding: 0;
+        }
+    }
+
+    @media screen and (max-width:480px) {
+        .experience__img{
+            width: 100%;
+            height: 100%;
+            padding: 0.25rem;
+        }
+    }
+
+    /* ------------------ container (from experience-container.css) ------------------ */
+    .experience__container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .experience__container:last-child{
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* ------------------ titles, text and info (small modules) ------------------ */
+    .experience__title{
+        font-weight: 700;
+        font-size: 1.375rem;
+        line-height: 26px;
+    }
+
+    @media screen and (max-width:480px) {
+        .experience__title{
+            font-size: 1rem;
+        }
+    }
+
+    .experience__text{
+        font-weight: 500;
+        font-size: 1rem;
+        line-height: 19px;
+        padding-top: .5rem;
+        padding-bottom: .5rem;
+    }
+
+    @media screen and (max-width:480px) {
+        .experience__text{
+            font-size: .8rem;
+        }
+    }
+
+    .experience__section__title{
+        padding-bottom: 2rem;
+        font-weight: 700;
+        font-size: 2rem;
+        line-height: 38px;
+    }
+
+    @media screen and (max-width: 768px) {
+        .experience__section__title{
+            font-size: 1.5rem;
+            line-height: 26px;  
+            padding-bottom: 0;
+        }
+    }
+
+    .experience__info-container{
+        padding-left: 3rem;
+    }
+
+    @media screen and (max-width: 768px) {
+        .experience__info-container{
+            padding-left: 0;
+            padding-top: 1rem;
+        }
+    }
+
+    @media screen and (max-width:480px) {
+        .experience__info-container{
+            padding-left: 1rem;
+        }
+    }
+
+    /* ------------------ repo & demo buttons (from experience-repo.css & experience-demo.css) ------------------ */
+    .experience__repo{
+        font-weight: 400;
+        font-size: 1.5rem;
+        line-height: 19px;
+        text-align: center;
+    }
+
+    .experience__button--repo, .experience__button--demo{    
+        background: #F5F5F5;
+        color: #2A7AE4;
+        border-radius: 30px;
+        height: 3.5rem;
+        width: 10.5rem;
+        transition: .2s;
+    }
+
+    .experience__button--repo:hover, .experience__button--demo:hover{    
+        transform: scale(1.1);
+        cursor: pointer;
+        text-decoration: underline;
+    }
+
+    .experience__demo{
+        font-weight: 400;
+        font-size: 1.5rem;
+        line-height: 19px;
+        text-align: center;
+    }
+
+    @media screen and (max-width: 768px) {
+        .experience__repo, .experience__demo{
+            font-size: 1rem;
+        }
+    }
+
+    @media screen and (max-width:480px) {
+        .experience__button--repo, .experience__button--demo{
+            width: 6rem;
+            height: 2rem;
+        }
+
+        .experience__repo, .experience__demo{
+            font-size: .7rem;
+        }
+    }
+
+    /* ------------------ misc/empty files (experience-description.css was empty) ------------------ */
